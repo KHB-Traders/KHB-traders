@@ -1,0 +1,235 @@
+html{
+  scroll-behavior:smooth;
+}
+#home,
+#about,
+#services,
+#why-us,
+#achievements,
+#contact {
+  scroll-margin-top: 80px;
+}
+:root{
+  --primary:#D4AF37;
+  --dark:#0d0d0d;
+  --dark2:#171717;
+  --white:#ffffff;
+  --gray:#c7c7c7;
+}
+
+.hero{
+  min-height:90vh;
+  display:flex;
+  align-items:center;
+  background:
+    linear-gradient(rgba(13,13,13,.88),rgba(13,13,13,.88)),
+    url("/about.jpg");
+  background-size:cover;
+  background-position:center;
+}
+.hero h1{
+  color:var(--primary);
+}
+
+.hero p{
+  color:var(--gray);
+}
+
+.btn-warning{
+  background:var(--primary);
+  border:none;
+  color:black;
+  font-weight:bold;
+}
+
+.btn-warning:hover{
+  background:#f0c94d;
+}
+
+.navbar{
+    position: sticky;
+    top:0;
+    z-index:1000;
+    background:#111;
+}
+/* =========================
+   BUTTON ANIMATION
+========================= */
+
+.btn{
+    transition: all 0.3s ease;
+}
+
+.btn:hover{
+    transform: translateY(-3px) scale(1.05);
+}
+
+/* Contact Section */
+
+.contact-form {
+  background: #1d2125;
+  border: 1px solid #d4af37;
+}
+
+.contact-info {
+  background: #1d2125;
+  border: 1px solid #d4af37;
+}
+
+.contact-form .form-control {
+  background: #2a2f35;
+  border: 1px solid #444;
+  color: white;
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.contact-form .form-control::placeholder {
+  color: #9aa0a6;
+}
+
+.contact-form .form-control:focus {
+  background: #2a2f35;
+  color: white;
+  border-color: #d4af37;
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.25);
+}
+
+.contact-form .btn-warning {
+  background: #d4af37;
+  border: none;
+  color: black;
+  transition: 0.3s;
+}
+
+.contact-form .btn-warning:hover {
+  background: #e5c65d;
+  transform: translateY(-2px);
+}
+
+.contact-info h6 {
+  margin-bottom: 4px;
+}
+.footer-icon{
+width:45px;
+height:45px;
+background:#D4AF37;
+color:black;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:20px;
+cursor:pointer;
+transition:.3s;
+}
+
+.footer-icon:hover{
+transform:translateY(-5px);
+background:white;
+}
+.contact-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+    color: white;
+}
+
+.contact-info-item:last-child {
+    border-bottom: none;
+}
+
+.contact-info-item svg {
+    flex-shrink: 0;
+    margin-top: 3px;
+}
+/* ===========================
+   SERVICE CARDS
+=========================== */
+
+.service-card {
+    background: #1d2125;
+    border: 1px solid #D4AF37;
+    border-radius: 18px;
+    transition: all 0.35s ease;
+    cursor: pointer;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(212,175,55,0.25);
+}
+
+.service-card svg {
+    font-size: 65px;
+    transition: 0.3s;
+}
+
+.service-card:hover svg {
+    transform: scale(1.15);
+}
+/* ===========================
+   FEATURE CARDS
+=========================== */
+
+.feature-card{
+    background:#1d2125;
+    border:1px solid #D4AF37;
+    border-radius:18px;
+    transition:all .35s ease;
+    cursor:pointer;
+}
+
+.feature-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(212,175,55,.25);
+}
+
+.feature-card svg{
+    transition:.3s;
+}
+
+.feature-card:hover svg{
+    transform:scale(1.15);
+}
+/* ===========================
+   STAT CARDS
+=========================== */
+
+.stat-card{
+    background:#1d2125;
+    border:1px solid #D4AF37;
+    border-radius:18px;
+    transition:.35s ease;
+}
+
+.stat-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(212,175,55,.25);
+}
+
+.stat-card svg{
+    transition:.3s;
+}
+
+.stat-card:hover svg{
+    transform:scale(1.15);
+}
+.footer-heading{
+    position: relative;
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+.footer-heading::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 60px;
+    height: 3px;
+    background: #D4AF37;
+    border-radius: 5px;
+}
