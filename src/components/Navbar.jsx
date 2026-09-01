@@ -5,7 +5,7 @@ function Navbar() {
     <nav className="navbar navbar-expand-lg navbar-dark px-4">
       <div className="container">
         <a className="navbar-brand fw-bold fs-3" href="#">
-          <span style={{ color: "#D4AF37" }}>KHB</span> TRADERS
+          <span style={{ color: "#D4AF37" }}>KHB</span> TRADERS PVT LTD
         </a>
 
         <div className="d-flex align-items-center">
