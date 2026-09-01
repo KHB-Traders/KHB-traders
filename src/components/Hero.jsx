@@ -6,7 +6,7 @@ function Hero() {
       <div className="container">
         <div className="row align-items-center">
           <div className="col-lg-6">
-            <span className="text-warning fw-bold">WELCOME TO KHB TRADERS</span>
+            <span className="text-warning fw-bold">WELCOME TO KHB TRADERS PVT LTD</span>
 
             <h1 className="display-3 fw-bold mt-3">
               Building Global Connections
@@ -29,7 +29,7 @@ function Hero() {
           <div className="col-lg-6 mb-4">
             <img
               src={aboutImage}
-              alt="KHB TRADERS"
+              alt="KHB TRADERS PVT LTD"
               className="img-fluid rounded shadow"
             />
           </div>

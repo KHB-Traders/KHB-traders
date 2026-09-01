@@ -8,7 +8,7 @@ function WhyChooseUs() {
     <section id="why-us" className="container py-5">
       <SectionHeading
         subtitle="WHY CHOOSE US"
-        title="Why Businesses Trust KHB Traders"
+        title="Why Businesses Trust KHB Traders PVT LTD"
       />
 
       <div className="row g-4">

@@ -20,7 +20,7 @@ function Footer() {
 
           <div className="col-lg-4">
 
-            <h4 className="footer-heading">KHB TRADERS</h4>
+            <h4 className="footer-heading">KHB TRADERS PVT LTD</h4>
 
             <p className="text-secondary mt-3">
               Building Global Connections through Construction,
@@ -134,7 +134,7 @@ function Footer() {
         <hr className="border-secondary my-4" />
 
         <p className="text-center text-secondary mb-0">
-          © 2026 KHB TRADERS. All Rights Reserved.
+          © 2026 KHB TRADERS PVT LTD. All Rights Reserved.
         </p>
 
       </div>

@@ -21,7 +21,7 @@ function About() {
         <div className="col-lg-6">
 
           <h5 className="text-warning fw-bold">
-            ABOUT KHB TRADERS
+            ABOUT KHB TRADERS PVT LTD
           </h5>
 
           <h2 className="fw-bold mb-4">
@@ -29,7 +29,7 @@ function About() {
           </h2>
 
           <p className="text-secondary">
-            KHB TRADERS is a Pakistan-based company specializing in
+            KHB TRADERS PVT LTD is a Pakistan-based company specializing in
             international trading, heavy machinery imports, industrial
             equipment sourcing, and professional construction services.
           </p>
