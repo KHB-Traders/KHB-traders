@@ -38,7 +38,7 @@ export default function Contact() {
         <label>Full name<input name="from_name" autoComplete="name" required maxLength={120} pattern=".*\S.*" /></label>
         <label>Phone number<input name="phone" autoComplete="tel" type="tel" required minLength={7} maxLength={30} pattern=".*[0-9].*" /></label>
         <label className="wide">Email address<input name="from_email" autoComplete="email" type="email" required maxLength={254} /></label>
-        <label className="wide">Project details<textarea name="message" rows={4} placeholder="What do you need and where?" required maxLength={3000} /></label>
+        <label className="wide">Enquiry details<textarea name="message" rows={4} placeholder="Include the item, specifications, quantity and delivery city." required maxLength={3000} /></label>
         <button disabled={status === 'sending'} className="btn sand" type="submit">
           {status === 'sending' ? 'Sending…' : 'Send enquiry'} <FiArrowUpRight aria-hidden="true" />
         </button>

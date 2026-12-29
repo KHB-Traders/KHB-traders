@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { FiArrowUpRight, FiMenu, FiX } from 'react-icons/fi'
 import Brand from './Brand'
 
-const links = { home: 'Home', services: 'Services', about: 'About us', contact: 'Contact' }
+const links = { home: 'Home', services: 'Imports', about: 'About us', leadership: 'Leadership', contact: 'Contact' }
 
 export default function Navbar() {
   const [open, setOpen] = useState(false)

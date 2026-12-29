@@ -1,18 +1,19 @@
 import { FiPlus, FiArrowUpRight } from 'react-icons/fi'
 
 const services = [
-  ['Heavy machinery imports', 'We source and import heavy machinery, including cranes, for projects in Pakistan. For a quote, tell us the machine type, capacity and delivery city.'],
-  ['Industrial equipment', 'We work with suppliers in South Korea, Canada and Vietnam to source industrial equipment. Share your specifications, preferred model and quantity.'],
-  ['Construction', 'We provide construction services across Pakistan, including house construction. Tell us the site location, size and what you need built.'],
-  ['Import & export', 'Our Lahore team handles international trade enquiries. Tell us what you want to import or export, the quantity and the origin and destination.'],
+  ['Machinery & hydraulic materials', 'We import heavy machinery, including cranes, as well as hydraulic materials. For a quote, share the machine model or material specifications and your delivery city.'],
+  ['Electrical breakers & magnets', 'For circuit breakers, tell us the voltage and current rating. For magnets, include the size, shape and intended use.'],
+  ['Motors, chargers & inverters', 'We import all kinds of motors, chargers and electric inverters. Send the model number or power rating and the quantity you need.'],
+  ['Kitchen items', 'Tell us which kitchen items you need, including the material, size and quantity for each item.'],
+  ['Gym equipment', 'For gym equipment, send a list of the machines or other items you need, along with any preferred models and dimensions.'],
 ]
 
 export default function Services() {
   return <section className="wrap block split services" id="services">
     <div>
-      <p className="eyebrow">Our services</p>
-      <h2>What we do</h2>
-      <a href="#contact" className="textlink">Discuss your project <FiArrowUpRight aria-hidden="true" /></a>
+      <p className="eyebrow">Product range</p>
+      <h2>What we import</h2>
+      <a href="#contact" className="textlink">Request a quote <FiArrowUpRight aria-hidden="true" /></a>
     </div>
     <div className="list">
       {services.map(([title, description], i) =>

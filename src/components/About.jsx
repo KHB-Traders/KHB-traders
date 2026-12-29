@@ -7,9 +7,9 @@ export default function About() {
       <div>
         <p className="eyebrow">About KHB Traders</p>
         <h2>Based in Lahore.<br />Sourcing worldwide.</h2>
-        <p>KHB TRADERS PVT LTD works with suppliers in South Korea, Canada and Vietnam to bring machinery and industrial equipment to Pakistan.</p>
-        <p>Our team also provides construction services across the country, from individual homes to larger projects.</p>
-        <a className="textlink" href="#contact">Contact our team <FiArrowDownRight aria-hidden="true" /></a>
+        <p>KHB TRADERS PVT LTD is a Lahore-based importer of machinery, industrial equipment and consumer goods. We work with suppliers in South Korea, Canada and Vietnam.</p>
+        <p>Our team also handles export enquiries and provides construction services, including house construction, across Pakistan.</p>
+        <a className="textlink" href="#leadership">Meet our leadership <FiArrowDownRight aria-hidden="true" /></a>
       </div>
     </div>
   </section>
