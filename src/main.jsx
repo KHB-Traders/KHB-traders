@@ -1,11 +1,7 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import 'bootstrap/dist/css/bootstrap.min.css'
-import './index.css'
-import App from './App.jsx'
+import { createRoot, hydrateRoot } from 'react-dom/client'
+import App from './App'
+import './App.css'
 
-createRoot(document.getElementById('root')).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-)
+const root = document.getElementById('root')
+if (root.firstElementChild) hydrateRoot(root, <App />)
+else createRoot(root).render(<App />)

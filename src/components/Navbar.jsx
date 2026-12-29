@@ -1,43 +1,46 @@
-import { FaPhoneAlt, FaEnvelope } from "react-icons/fa";
+import { useEffect, useRef, useState } from 'react'
+import { FiArrowUpRight, FiMenu, FiX } from 'react-icons/fi'
+import Brand from './Brand'
 
-function Navbar() {
-  return (
-    <nav className="navbar navbar-expand-lg navbar-dark px-4">
-      <div className="container">
-        <a className="navbar-brand fw-bold fs-3" href="#">
-          <span style={{ color: "#D4AF37" }}>KHB</span> TRADERS PVT LTD
-        </a>
+const links = { home: 'Home', services: 'Services', about: 'About us', contact: 'Contact' }
 
-        <div className="d-flex align-items-center">
-          <a href="#home" className="nav-link text-white mx-2">
-            Home
-          </a>
+export default function Navbar() {
+  const [open, setOpen] = useState(false)
+  const [active, setActive] = useState('home')
+  const toggle = useRef(null)
 
-          <a href="#about" className="nav-link text-white mx-2">
-            About
-          </a>
+  useEffect(() => {
+    const sections = Object.keys(links).map(id => document.getElementById(id))
+    function track() {
+      const end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2
+      setActive(end ? 'contact' : sections.filter(s => s.getBoundingClientRect().top <= 130).at(-1)?.id || 'home')
+    }
+    track()
+    window.addEventListener('scroll', track, { passive: true })
+    return () => window.removeEventListener('scroll', track)
+  }, [])
 
-          <a href="#services" className="nav-link text-white mx-2">
-            Services
-          </a>
-
-          <a href="#contact" className="nav-link text-white mx-2">
-            Contact
-          </a>
-        </div>
-
-        <div className="d-flex align-items-center">
-          <FaPhoneAlt className="text-warning me-2" />
-
-          <span className="text-white me-4">+92 321 4710220</span>
-
-          <FaEnvelope className="text-warning me-2" />
-
-          <span className="text-white">traderskhb@gmail.com</span>
-        </div>
-      </div>
-    </nav>
-  );
+  return <header onBlur={event => {
+    if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false)
+  }} onKeyDown={event => {
+    if (event.key === 'Escape' && open) {
+      setOpen(false)
+      toggle.current.focus()
+    }
+  }}>
+    <div className="wrap bar" onClick={event => {
+      if (event.target.closest('a')) setOpen(false)
+    }}>
+      <Brand />
+      <button ref={toggle} className="menu" type="button" aria-label={open ? 'Close menu' : 'Open menu'}
+        aria-expanded={open} aria-controls="navigation" onClick={() => setOpen(!open)}>
+        {open ? <FiX /> : <FiMenu />}
+      </button>
+      <nav id="navigation" aria-label="Main" className={open ? 'open' : ''}>
+        {Object.entries(links).map(([id, title]) =>
+          <a key={id} href={'#' + id} aria-current={active === id ? 'location' : undefined}>{title}</a>)}
+      </nav>
+      <a className="btn dark" href="#contact">Get a quote <FiArrowUpRight aria-hidden="true" /></a>
+    </div>
+  </header>
 }
-
-export default Navbar;

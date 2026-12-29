@@ -1,41 +1,15 @@
-import Hero from "../components/Hero";
-import About from "../components/About";
-import Services from "../components/Services";
-import WhyChooseUs from "../components/WhyChooseUs";
-import StatsSection from "../components/StatsSection";
-import Contact from "../components/Contact";
-import Footer from "../components/Footer";
+import Hero from '../components/Hero'
+import StatsSection from '../components/StatsSection'
+import About from '../components/About'
+import Services from '../components/Services'
+import Contact from '../components/Contact'
 
-function Home() {
-  return (
-    <>
-      <>
-  <section id="home">
+export default function Home() {
+  return <main id="main">
     <Hero />
-  </section>
-
-  <section id="about">
-    <About />
-  </section>
-
-  <section id="services">
+    <StatsSection />
     <Services />
-  </section>
-
-  <section id="projects">
-    <WhyChooseUs />
-    <StatsSection /> 
-  </section>
-
-  <section id="contact">
+    <About />
     <Contact />
-  </section>
-
-  <Footer />
-</>
-
-    </>
-  );
+  </main>
 }
-
-export default Home;

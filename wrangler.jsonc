@@ -1,0 +1,12 @@
+{
+  "name": "khb-traders",
+  "compatibility_date": "2026-08-01",
+  "main": "worker.mjs",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/", "/index.html", "/index", "/robots.txt", "/sitemap.xml"]
+  }
+}

@@ -1,42 +1,20 @@
-import aboutImage from "../assets/about.jpg";
+import { FiArrowDownRight, FiPhone } from 'react-icons/fi'
 
-function Hero() {
-  return (
-    <section id="home" className="hero bg-dark text-white py-5">
-      <div className="container">
-        <div className="row align-items-center">
-          <div className="col-lg-6">
-            <span className="text-warning fw-bold">WELCOME TO KHB TRADERS PVT LTD</span>
-
-            <h1 className="display-3 fw-bold mt-3">
-              Building Global Connections
-            </h1>
-
-            <p className="lead mt-4">
-              Trusted supplier of heavy machinery and industrial equipment from
-              South Korea, Canada and Vietnam, delivering reliable construction
-              solutions across Pakistan.
-            </p>
-
-            <a
-              href="#contact"
-              className="btn btn-warning btn-lg fw-bold mt-3 mb-4 px-5 py-3 d-inline-block"
-            >
-              Contact Us
-            </a>
-          </div>
-
-          <div className="col-lg-6 mb-4">
-            <img
-              src={aboutImage}
-              alt="KHB TRADERS PVT LTD"
-              className="img-fluid rounded shadow"
-            />
-          </div>
-        </div>
+export default function Hero() {
+  return <section className="hero" id="home">
+    <picture>
+      <source media="(max-width: 760px)" srcSet="/excavator-small.webp" />
+      <img fetchPriority="high" width="1984" height="793" src="/excavator.webp" alt="" />
+    </picture>
+    <div className="wrap">
+      <h1><span className="eyebrow">KHB TRADERS PVT LTD</span>
+        Heavy machinery<br /><span className="accent">&amp;</span> construction
+      </h1>
+      <p>We import heavy machinery and industrial equipment and provide construction services across Pakistan.</p>
+      <div className="actions">
+        <a className="btn sand" href="#services">Explore services <FiArrowDownRight aria-hidden="true" /></a>
+        <a className="phone" href="tel:+923214710220"><FiPhone aria-hidden="true" /> +92 321 4710220</a>
       </div>
-    </section>
-  );
+    </div>
+  </section>
 }
-
-export default Hero;

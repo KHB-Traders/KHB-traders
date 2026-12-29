@@ -1,42 +1,19 @@
-import { FaBuilding, FaSmile, FaGlobeAsia, FaTruck } from "react-icons/fa";
-import StatCard from "./StatCard";
-import SectionHeading from "./SectionHeading";
+import { FiGlobe, FiUsers, FiAward, FiTruck } from 'react-icons/fi'
 
-function StatsSection() {
-  return (
-    <section id="achievements" className="container py-5">
-      <SectionHeading
-  subtitle="OUR ACHIEVEMENTS"
-  title="Numbers That Speak For Us"
-/>
+const stats = [
+  [FiAward, '10', 'Years of experience'],
+  [FiTruck, '1,000', 'Machines imported'],
+  [FiUsers, '500', 'Clients served'],
+  [FiGlobe, '5', 'Countries served'],
+]
 
-      <div className="row">
-        <StatCard
-          icon={<FaBuilding size={55} className="text-warning" />}
-          number={10}
-          title="Years Experience"
-        />
-
-        <StatCard
-          icon={<FaSmile size={55} className="text-warning" />}
-          number={500}
-          title="Happy Clients"
-        />
-
-        <StatCard
-          icon={<FaGlobeAsia size={55} className="text-warning" />}
-          number={5}
-          title="Countries Served"
-        />
-
-        <StatCard
-          icon={<FaTruck size={55} className="text-warning" />}
-          number={1000}
-          title="Machines Imported"
-        />
-      </div>
-    </section>
-  );
+export default function StatsSection() {
+  return <div id="projects" className="figures">
+    <dl id="achievements" className="wrap">
+      {stats.map(([Icon, number, title]) => <div key={title}>
+        <dt><Icon aria-hidden="true" />{title}</dt>
+        <dd>{number}<span>+</span></dd>
+      </div>)}
+    </dl>
+  </div>
 }
-
-export default StatsSection;
