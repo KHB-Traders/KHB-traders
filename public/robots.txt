@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://khb-traders.tinkercad083.workers.dev/sitemap.xml
+Sitemap: https://khbtraders.pages.dev/sitemap.xml
